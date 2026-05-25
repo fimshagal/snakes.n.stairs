@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Колатц — qn+w</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="pixi-root"></div>
+      <div id="controls">
+        <h1>Зворотній граф Колатца</h1>
+        <div class="row formula" id="formula-display">q·n + w, n непарне → n/2, n парне</div>
+        <div class="row">
+          <label>q <input type="number" id="input-q" value="3" min="1" step="1" /></label>
+          <label>w <input type="number" id="input-w" value="1" min="-99" step="1" /></label>
+        </div>
+        <div class="row">
+          <button data-preset="3,1" class="active">3n+1</button>
+          <button data-preset="5,1">5n+1</button>
+          <button data-preset="7,1">7n+1</button>
+          <button data-preset="1,1">n+1</button>
+        </div>
+        <div class="row">
+          <button id="btn-play">▶ Старт</button>
+          <button id="btn-rebuild">↻ Перебудувати</button>
+        </div>
+      </div>
+      <div id="stats"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
